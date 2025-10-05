@@ -1,5 +1,5 @@
 //operator
-// + - * / % 
+// + - * / % **
 //comparison = true false == != > <= <= === !==
 //==, != ไม่สนใจ datatype
 console.log(111 == '111');
@@ -27,3 +27,12 @@ data2++
 ++data2
 data2++
 console.log(data2);
+
+//null list coalesing operator ?? ใช้ตรวจ null / undefined
+let aa =null;
+let bb
+let cc = 'dti sau'
+console.log('..............');
+console.log(aa ?? 'hello');
+console.log(bb ?? 'HI');
+console.log(cc ?? 'hey');
